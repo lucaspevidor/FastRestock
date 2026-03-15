@@ -13,7 +13,7 @@ Fast Restock is a lightweight MelonLoader mod for GHPC that removes the player's
 - Built against .NET Framework 4.7.2 (project targets C# 7.3)
 
 ## Installation
-1. Build the project in Visual Studio (Release). The mod assembly will be the compiled DLL (for example `FastRestock.dll`).
+1. Download the latest release from [here](https://github.com/lucaspevidor/FastRestock/releases/tag/v1.0.0) or build the project in Visual Studio (Release). The mod assembly will be the compiled DLL (for example `FastRestock.dll`).
 2. Copy the compiled DLL to the game's `Mods` folder (the root `Mods` directory where MelonLoader loads managed mods).
 3. Start the game. MelonLoader will load the mod automatically.
 
